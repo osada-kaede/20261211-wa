@@ -1,0 +1,17 @@
+body {
+  padding: 30px;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+#status {
+  margin: 20px 0;
+}
+
+#result {
+  padding: 20px;
+  border: 1px solid #ccc;
+}
